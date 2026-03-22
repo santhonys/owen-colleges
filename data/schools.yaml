@@ -17,67 +17,1243 @@
 # Rating scales are 1-10 unless noted otherwise.
 # ============================================================================
 
-schools: []
+schools:
 
-# Example entry (uncomment and modify):
-#
-# schools:
-#   - name: "University of Example"
-#     location:
-#       city: "Exampleville"
-#       state: "FL"
-#     type: "university"           # university | lac | technical
-#     setting: "suburban"          # urban | suburban | rural | college-town
-#     size_undergrad: 35000
-#     campus_vibe:
-#       - "spirited"
-#       - "diverse"
-#
-#     # Academics
-#     us_news_ranking: 30
-#     acceptance_rate: 0.35
-#     middle_50_sat: "1250-1420"
-#     middle_50_act: "28-32"
-#     student_faculty_ratio: "17:1"
-#     popular_majors:
-#       - "Engineering"
-#       - "Business"
-#     strengths:
-#       - "Engineering"
-#       - "Marine Biology"
-#     honors_program: true
-#     research_opportunities: "Strong undergrad research program, summer REUs available"
-#
-#     # Financial
-#     tuition_oop: 45000
-#     estimated_net_price: 28000
-#     merit_scholarship_available: true
-#     need_blind: true
-#     meets_full_need: false
-#     financial_notes: "Auto-merit for SAT above 1400"
-#
-#     # Campus Life
-#     housing_guarantee_years: 2
-#     greek_life_pct: 0.15
-#     d1_sports: true
-#     club_sports_notable:
-#       - "Rugby"
-#       - "Sailing"
-#     food_rating: 7
-#     campus_safety_notes: "Well-lit campus, escort service available"
-#
-#     # Logistics
-#     distance_from_home_miles: 250
-#     drive_time: "4h"
-#     nearest_airport: "EXM"
-#     visit_date: "2026-04-15"
-#     visit_status: "scheduled"    # not-scheduled | scheduled | visited | declined
-#
-#     # Our Assessment (after visit)
-#     owen_rating: null
-#     parent_rating: null
-#     fit_notes: ""
-#     concerns: []
-#     standout_moments: []
-#     would_apply: null             # yes | no | maybe
-#     tier: null                    # reach | target | safety
+  # ---------------------------------------------------------------------------
+  # IVY LEAGUE / NORTHEAST
+  # ---------------------------------------------------------------------------
+
+  - name: "Yale University"
+    location:
+      city: "New Haven"
+      state: "CT"
+    type: "university"
+    setting: "urban"
+    size_undergrad: 6600
+    campus_vibe:
+      - "intellectual"
+      - "artsy"
+
+    # Academics
+    us_news_ranking: 5
+    acceptance_rate: 0.035
+    middle_50_sat: "1520-1580"
+    middle_50_act: "34-36"
+    student_faculty_ratio: "5:1"
+    popular_majors:
+      - "Economics"
+      - "Political Science"
+      - "History"
+      - "Computer Science"
+    strengths:
+      - "Humanities"
+      - "Law (undergrad pipeline)"
+      - "Drama / Theater"
+      - "Political Science"
+      - "Economics"
+    honors_program: false
+    research_opportunities: "Extensive undergrad research; residential college system fosters close faculty relationships"
+
+    # Financial
+    tuition_oop: 87150
+    estimated_net_price: 18500
+    merit_scholarship_available: false
+    need_blind: true
+    meets_full_need: true
+    financial_notes: "No merit aid — all aid is need-based. Families under $75k pay nothing."
+
+    # Campus Life
+    housing_guarantee_years: 4
+    greek_life_pct: 0.10
+    d1_sports: true
+    club_sports_notable:
+      - "Rugby"
+      - "Sailing"
+      - "Ultimate Frisbee"
+    food_rating: 8
+    campus_safety_notes: "Campus is safe; New Haven has rougher areas beyond campus borders"
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  - name: "Brown University"
+    location:
+      city: "Providence"
+      state: "RI"
+    type: "university"
+    setting: "urban"
+    size_undergrad: 7200
+    campus_vibe:
+      - "open-minded"
+      - "creative"
+
+    # Academics
+    us_news_ranking: 9
+    acceptance_rate: 0.05
+    middle_50_sat: "1500-1570"
+    middle_50_act: "34-36"
+    student_faculty_ratio: "6:1"
+    popular_majors:
+      - "Computer Science"
+      - "Economics"
+      - "Biology"
+      - "Engineering"
+    strengths:
+      - "Open Curriculum (no core requirements)"
+      - "Computer Science"
+      - "Neuroscience"
+      - "Literary Arts"
+    honors_program: false
+    research_opportunities: "Strong undergrad research culture; Brown-RISD dual degree option"
+
+    # Financial
+    tuition_oop: 86760
+    estimated_net_price: 20000
+    merit_scholarship_available: false
+    need_blind: true
+    meets_full_need: true
+    financial_notes: "Need-based only. Open Curriculum means no wasted credits."
+
+    # Campus Life
+    housing_guarantee_years: 4
+    greek_life_pct: 0.08
+    d1_sports: true
+    club_sports_notable:
+      - "Rugby"
+      - "Quidditch"
+    food_rating: 7
+    campus_safety_notes: "College Hill feels safe and walkable"
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  - name: "Columbia University"
+    location:
+      city: "New York"
+      state: "NY"
+    type: "university"
+    setting: "urban"
+    size_undergrad: 8900
+    campus_vibe:
+      - "intense"
+      - "cosmopolitan"
+
+    # Academics
+    us_news_ranking: 3
+    acceptance_rate: 0.04
+    middle_50_sat: "1510-1570"
+    middle_50_act: "34-36"
+    student_faculty_ratio: "6:1"
+    popular_majors:
+      - "Computer Science"
+      - "Economics"
+      - "Political Science"
+      - "Engineering"
+    strengths:
+      - "Core Curriculum"
+      - "Journalism"
+      - "Engineering (Fu Foundation)"
+      - "Political Science"
+      - "Film"
+    honors_program: false
+    research_opportunities: "NYC location = unmatched internship/research access; strong faculty mentorship"
+
+    # Financial
+    tuition_oop: 90000
+    estimated_net_price: 19000
+    merit_scholarship_available: false
+    need_blind: true
+    meets_full_need: true
+    financial_notes: "Need-based only. NYC cost of living is a factor even with aid."
+
+    # Campus Life
+    housing_guarantee_years: 4
+    greek_life_pct: 0.12
+    d1_sports: true
+    club_sports_notable:
+      - "Fencing"
+      - "Sailing"
+    food_rating: 6
+    campus_safety_notes: "Morningside Heights campus is relatively contained; NYC street smarts needed"
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  # ---------------------------------------------------------------------------
+  # BOSTON AREA
+  # ---------------------------------------------------------------------------
+
+  - name: "MIT"
+    location:
+      city: "Cambridge"
+      state: "MA"
+    type: "technical"
+    setting: "urban"
+    size_undergrad: 4600
+    campus_vibe:
+      - "nerdy"
+      - "collaborative"
+
+    # Academics
+    us_news_ranking: 2
+    acceptance_rate: 0.04
+    middle_50_sat: "1520-1580"
+    middle_50_act: "35-36"
+    student_faculty_ratio: "3:1"
+    popular_majors:
+      - "Computer Science"
+      - "Engineering"
+      - "Mathematics"
+      - "Physics"
+    strengths:
+      - "Engineering (all disciplines)"
+      - "Computer Science"
+      - "Mathematics"
+      - "Physics"
+      - "Economics"
+    honors_program: false
+    research_opportunities: "UROP program — 90%+ of students do research; world-class labs"
+
+    # Financial
+    tuition_oop: 82730
+    estimated_net_price: 19500
+    merit_scholarship_available: false
+    need_blind: true
+    meets_full_need: true
+    financial_notes: "Need-based only. Families under $75k pay nothing. Very generous aid."
+
+    # Campus Life
+    housing_guarantee_years: 4
+    greek_life_pct: 0.25
+    d1_sports: true
+    club_sports_notable:
+      - "Robotics"
+      - "Sailing"
+      - "Quidditch"
+    food_rating: 6
+    campus_safety_notes: "Cambridge is very safe; campus well-lit"
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  - name: "Boston College"
+    location:
+      city: "Chestnut Hill"
+      state: "MA"
+    type: "university"
+    setting: "suburban"
+    size_undergrad: 9900
+    campus_vibe:
+      - "preppy"
+      - "spirited"
+
+    # Academics
+    us_news_ranking: 39
+    acceptance_rate: 0.15
+    middle_50_sat: "1430-1530"
+    middle_50_act: "33-35"
+    student_faculty_ratio: "11:1"
+    popular_majors:
+      - "Finance"
+      - "Economics"
+      - "Biology"
+      - "Nursing"
+    strengths:
+      - "Business (Carroll School)"
+      - "Nursing"
+      - "Theology"
+      - "Education"
+    honors_program: true
+    research_opportunities: "Growing undergrad research; strong Jesuit liberal arts foundation"
+
+    # Financial
+    tuition_oop: 85080
+    estimated_net_price: 32000
+    merit_scholarship_available: true
+    need_blind: true
+    meets_full_need: true
+    financial_notes: "Presidential Scholars program for top admits. Meets 100% need."
+
+    # Campus Life
+    housing_guarantee_years: 3
+    greek_life_pct: 0.0
+    d1_sports: true
+    club_sports_notable:
+      - "Hockey (huge culture)"
+      - "Sailing"
+    food_rating: 8
+    campus_safety_notes: "Chestnut Hill is very safe, affluent suburb. Beautiful Gothic campus."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "target"
+
+  # ---------------------------------------------------------------------------
+  # NEW YORK
+  # ---------------------------------------------------------------------------
+
+  - name: "NYU"
+    location:
+      city: "New York"
+      state: "NY"
+    type: "university"
+    setting: "urban"
+    size_undergrad: 29000
+    campus_vibe:
+      - "independent"
+      - "urban"
+
+    # Academics
+    us_news_ranking: 35
+    acceptance_rate: 0.08
+    middle_50_sat: "1470-1560"
+    middle_50_act: "33-35"
+    student_faculty_ratio: "8:1"
+    popular_majors:
+      - "Business"
+      - "Film"
+      - "Economics"
+      - "Computer Science"
+    strengths:
+      - "Business (Stern)"
+      - "Film (Tisch)"
+      - "Journalism"
+      - "Global Programs"
+      - "Performing Arts"
+    honors_program: true
+    research_opportunities: "NYC is the campus — endless internship and research access"
+
+    # Financial
+    tuition_oop: 86000
+    estimated_net_price: 35000
+    merit_scholarship_available: true
+    need_blind: false
+    meets_full_need: false
+    financial_notes: "Not need-blind. Merit scholarships available but competitive. NYC living costs add up."
+
+    # Campus Life
+    housing_guarantee_years: 1
+    greek_life_pct: 0.05
+    d1_sports: true
+    club_sports_notable:
+      - "Fencing"
+    food_rating: 7
+    campus_safety_notes: "No traditional campus — spread across Greenwich Village. Safe area but very urban."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  # ---------------------------------------------------------------------------
+  # SOUTHEAST
+  # ---------------------------------------------------------------------------
+
+  - name: "Georgia Tech"
+    location:
+      city: "Atlanta"
+      state: "GA"
+    type: "technical"
+    setting: "urban"
+    size_undergrad: 18500
+    campus_vibe:
+      - "hardworking"
+      - "engineering-focused"
+
+    # Academics
+    us_news_ranking: 33
+    acceptance_rate: 0.17
+    middle_50_sat: "1410-1540"
+    middle_50_act: "32-35"
+    student_faculty_ratio: "15:1"
+    popular_majors:
+      - "Computer Science"
+      - "Mechanical Engineering"
+      - "Industrial Engineering"
+      - "Business Administration"
+    strengths:
+      - "Computer Science (#5 nationally)"
+      - "Engineering (all disciplines)"
+      - "Business (Scheller)"
+      - "Design"
+    honors_program: true
+    research_opportunities: "Major research university; undergrads can join labs early. Strong co-op program."
+
+    # Financial
+    tuition_oop: 55000
+    estimated_net_price: 30000
+    merit_scholarship_available: true
+    need_blind: false
+    meets_full_need: false
+    financial_notes: "OOS tuition ~$55k. Strong merit scholarships (Stamps, President's). Great ROI for STEM."
+
+    # Campus Life
+    housing_guarantee_years: 1
+    greek_life_pct: 0.25
+    d1_sports: true
+    club_sports_notable:
+      - "Club Football"
+      - "Ultimate Frisbee"
+    food_rating: 6
+    campus_safety_notes: "Midtown Atlanta campus; some surrounding area concerns but campus police active"
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "target"
+
+  - name: "Emory University"
+    location:
+      city: "Atlanta"
+      state: "GA"
+    type: "university"
+    setting: "suburban"
+    size_undergrad: 7100
+    campus_vibe:
+      - "polished"
+      - "pre-professional"
+
+    # Academics
+    us_news_ranking: 24
+    acceptance_rate: 0.11
+    middle_50_sat: "1450-1540"
+    middle_50_act: "33-35"
+    student_faculty_ratio: "9:1"
+    popular_majors:
+      - "Business"
+      - "Biology"
+      - "Nursing"
+      - "Economics"
+    strengths:
+      - "Pre-Med / Public Health"
+      - "Business (Goizueta)"
+      - "Nursing"
+      - "Psychology"
+    honors_program: true
+    research_opportunities: "CDC next door; strong undergrad research in health sciences"
+
+    # Financial
+    tuition_oop: 83000
+    estimated_net_price: 30000
+    merit_scholarship_available: true
+    need_blind: true
+    meets_full_need: true
+    financial_notes: "Emory Scholars program (full tuition). Meets 100% demonstrated need."
+
+    # Campus Life
+    housing_guarantee_years: 2
+    greek_life_pct: 0.30
+    d1_sports: true
+    club_sports_notable:
+      - "Club Lacrosse"
+      - "Club Soccer"
+    food_rating: 7
+    campus_safety_notes: "Druid Hills is a safe, leafy suburb. Beautiful campus."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  - name: "Duke University"
+    location:
+      city: "Durham"
+      state: "NC"
+    type: "university"
+    setting: "suburban"
+    size_undergrad: 6800
+    campus_vibe:
+      - "spirited"
+      - "driven"
+
+    # Academics
+    us_news_ranking: 7
+    acceptance_rate: 0.05
+    middle_50_sat: "1510-1570"
+    middle_50_act: "34-36"
+    student_faculty_ratio: "6:1"
+    popular_majors:
+      - "Computer Science"
+      - "Economics"
+      - "Public Policy"
+      - "Biology"
+    strengths:
+      - "Engineering (Pratt)"
+      - "Public Policy (Sanford)"
+      - "Pre-Med"
+      - "Computer Science"
+      - "Basketball culture"
+    honors_program: false
+    research_opportunities: "Bass Connections interdisciplinary research program; strong faculty mentorship"
+
+    # Financial
+    tuition_oop: 87195
+    estimated_net_price: 20000
+    merit_scholarship_available: true
+    need_blind: true
+    meets_full_need: true
+    financial_notes: "Robertson Scholars (full ride, shared with UNC). Meets 100% need."
+
+    # Campus Life
+    housing_guarantee_years: 3
+    greek_life_pct: 0.30
+    d1_sports: true
+    club_sports_notable:
+      - "Club Lacrosse"
+      - "Outing Club"
+    food_rating: 8
+    campus_safety_notes: "Gothic campus is stunning and feels safe. Durham improving but some rougher areas."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  # ---------------------------------------------------------------------------
+  # CALIFORNIA
+  # ---------------------------------------------------------------------------
+
+  - name: "Stanford University"
+    location:
+      city: "Stanford"
+      state: "CA"
+    type: "university"
+    setting: "suburban"
+    size_undergrad: 8500
+    campus_vibe:
+      - "sunny"
+      - "entrepreneurial"
+
+    # Academics
+    us_news_ranking: 3
+    acceptance_rate: 0.035
+    middle_50_sat: "1510-1580"
+    middle_50_act: "34-36"
+    student_faculty_ratio: "5:1"
+    popular_majors:
+      - "Computer Science"
+      - "Engineering"
+      - "Economics"
+      - "Human Biology"
+    strengths:
+      - "Computer Science"
+      - "Engineering"
+      - "Entrepreneurship / Startups"
+      - "Humanities"
+      - "Athletics"
+    honors_program: false
+    research_opportunities: "World-class across every field. Undergrad research strongly encouraged."
+
+    # Financial
+    tuition_oop: 87225
+    estimated_net_price: 16000
+    merit_scholarship_available: false
+    need_blind: true
+    meets_full_need: true
+    financial_notes: "Families under $100k: tuition free. Under $150k: tuition + room/board free."
+
+    # Campus Life
+    housing_guarantee_years: 4
+    greek_life_pct: 0.15
+    d1_sports: true
+    club_sports_notable:
+      - "Cycling"
+      - "Sailing"
+      - "Rugby"
+    food_rating: 8
+    campus_safety_notes: "8,000-acre campus is extremely safe. Biking culture."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  - name: "UC Berkeley"
+    location:
+      city: "Berkeley"
+      state: "CA"
+    type: "university"
+    setting: "urban"
+    size_undergrad: 32800
+    campus_vibe:
+      - "activist"
+      - "intellectual"
+
+    # Academics
+    us_news_ranking: 15
+    acceptance_rate: 0.11
+    middle_50_sat: "1410-1540"
+    middle_50_act: "32-35"
+    student_faculty_ratio: "20:1"
+    popular_majors:
+      - "Computer Science"
+      - "Economics"
+      - "Electrical Engineering"
+      - "Data Science"
+    strengths:
+      - "Computer Science (#1)"
+      - "Engineering"
+      - "Business (Haas)"
+      - "Chemistry"
+      - "Physics"
+    honors_program: true
+    research_opportunities: "Top research university; undergrads can access world-class labs"
+
+    # Financial
+    tuition_oop: 72000
+    estimated_net_price: 42000
+    merit_scholarship_available: true
+    need_blind: false
+    meets_full_need: false
+    financial_notes: "OOS tuition is steep (~$72k total). Regents' Scholarship for top admits. Limited OOS aid."
+
+    # Campus Life
+    housing_guarantee_years: 2
+    greek_life_pct: 0.10
+    d1_sports: true
+    club_sports_notable:
+      - "Rugby (powerhouse)"
+      - "Crew"
+    food_rating: 6
+    campus_safety_notes: "Telegraph Ave area can feel sketchy. Campus itself is well-patrolled."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  - name: "UCLA"
+    location:
+      city: "Los Angeles"
+      state: "CA"
+    type: "university"
+    setting: "urban"
+    size_undergrad: 33000
+    campus_vibe:
+      - "social"
+      - "sunny"
+
+    # Academics
+    us_news_ranking: 15
+    acceptance_rate: 0.09
+    middle_50_sat: "1400-1540"
+    middle_50_act: "31-35"
+    student_faculty_ratio: "18:1"
+    popular_majors:
+      - "Biology"
+      - "Psychology"
+      - "Economics"
+      - "Political Science"
+    strengths:
+      - "Film / Theater (TFT)"
+      - "Engineering"
+      - "Pre-Med"
+      - "Psychology"
+      - "Athletics"
+    honors_program: true
+    research_opportunities: "Enormous research output; undergrads can participate but large class sizes early on"
+
+    # Financial
+    tuition_oop: 70000
+    estimated_net_price: 40000
+    merit_scholarship_available: true
+    need_blind: false
+    meets_full_need: false
+    financial_notes: "OOS sticker ~$70k. Regents Scholarship available. Blue & Gold for in-state."
+
+    # Campus Life
+    housing_guarantee_years: 3
+    greek_life_pct: 0.13
+    d1_sports: true
+    club_sports_notable:
+      - "Club Surf"
+      - "Club Soccer"
+    food_rating: 9
+    campus_safety_notes: "Westwood is very safe. Campus is large but well-patrolled."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  - name: "Caltech"
+    location:
+      city: "Pasadena"
+      state: "CA"
+    type: "technical"
+    setting: "suburban"
+    size_undergrad: 1000
+    campus_vibe:
+      - "intense"
+      - "quirky"
+
+    # Academics
+    us_news_ranking: 6
+    acceptance_rate: 0.03
+    middle_50_sat: "1530-1580"
+    middle_50_act: "35-36"
+    student_faculty_ratio: "3:1"
+    popular_majors:
+      - "Computer Science"
+      - "Physics"
+      - "Mechanical Engineering"
+      - "Mathematics"
+    strengths:
+      - "Physics"
+      - "Engineering"
+      - "Computer Science"
+      - "Chemistry"
+      - "JPL / NASA partnership"
+    honors_program: false
+    research_opportunities: "Nearly every undergrad does research. Access to JPL. Tiny class sizes."
+
+    # Financial
+    tuition_oop: 83000
+    estimated_net_price: 22000
+    merit_scholarship_available: false
+    need_blind: true
+    meets_full_need: true
+    financial_notes: "Need-based only. Meets full need. Very small school = personalized experience."
+
+    # Campus Life
+    housing_guarantee_years: 4
+    greek_life_pct: 0.0
+    d1_sports: false
+    club_sports_notable:
+      - "Ultimate Frisbee"
+    food_rating: 6
+    campus_safety_notes: "Pasadena is very safe. Tiny campus is tight-knit."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  - name: "Pomona College"
+    location:
+      city: "Claremont"
+      state: "CA"
+    type: "lac"
+    setting: "suburban"
+    size_undergrad: 1800
+    campus_vibe:
+      - "laid-back"
+      - "tight-knit"
+
+    # Academics
+    us_news_ranking: 4  # LAC ranking
+    acceptance_rate: 0.07
+    middle_50_sat: "1470-1560"
+    middle_50_act: "33-35"
+    student_faculty_ratio: "7:1"
+    popular_majors:
+      - "Economics"
+      - "Computer Science"
+      - "Mathematics"
+      - "Politics"
+    strengths:
+      - "Claremont Consortium (5 colleges, shared resources)"
+      - "Economics"
+      - "Sciences"
+      - "Close faculty mentorship"
+    honors_program: false
+    research_opportunities: "Summer undergrad research funding. Consortium gives access to 5 colleges' resources."
+
+    # Financial
+    tuition_oop: 82000
+    estimated_net_price: 18000
+    merit_scholarship_available: false
+    need_blind: true
+    meets_full_need: true
+    financial_notes: "Need-based only. Meets full need. Consortium = big school resources, small school feel."
+
+    # Campus Life
+    housing_guarantee_years: 4
+    greek_life_pct: 0.0
+    d1_sports: false
+    club_sports_notable:
+      - "Cross-registration sports with Claremont-Mudd-Scripps"
+    food_rating: 8
+    campus_safety_notes: "Claremont is a quiet, safe college town. SoCal weather year-round."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  # ---------------------------------------------------------------------------
+  # MIDWEST
+  # ---------------------------------------------------------------------------
+
+  - name: "Carnegie Mellon University"
+    location:
+      city: "Pittsburgh"
+      state: "PA"
+    type: "university"
+    setting: "urban"
+    size_undergrad: 7500
+    campus_vibe:
+      - "driven"
+      - "techy"
+
+    # Academics
+    us_news_ranking: 24
+    acceptance_rate: 0.11
+    middle_50_sat: "1500-1570"
+    middle_50_act: "34-36"
+    student_faculty_ratio: "5:1"
+    popular_majors:
+      - "Computer Science"
+      - "Engineering"
+      - "Business"
+      - "Information Systems"
+    strengths:
+      - "Computer Science (top 3)"
+      - "Robotics"
+      - "Drama / Fine Arts"
+      - "Business (Tepper)"
+      - "Engineering"
+    honors_program: false
+    research_opportunities: "World-class CS/AI/Robotics research. Undergrads actively involved."
+
+    # Financial
+    tuition_oop: 82000
+    estimated_net_price: 35000
+    merit_scholarship_available: true
+    need_blind: true
+    meets_full_need: true
+    financial_notes: "Meets full need. Some merit scholarships. Strong ROI for CS/engineering."
+
+    # Campus Life
+    housing_guarantee_years: 2
+    greek_life_pct: 0.15
+    d1_sports: true
+    club_sports_notable:
+      - "Buggy (unique CMU tradition)"
+      - "Club Ultimate"
+    food_rating: 6
+    campus_safety_notes: "Oakland neighborhood is a college area, generally safe."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  - name: "University of Notre Dame"
+    location:
+      city: "Notre Dame"
+      state: "IN"
+    type: "university"
+    setting: "suburban"
+    size_undergrad: 8900
+    campus_vibe:
+      - "tradition-rich"
+      - "tight-knit"
+
+    # Academics
+    us_news_ranking: 18
+    acceptance_rate: 0.12
+    middle_50_sat: "1430-1540"
+    middle_50_act: "33-35"
+    student_faculty_ratio: "10:1"
+    popular_majors:
+      - "Finance"
+      - "Economics"
+      - "Political Science"
+      - "Accounting"
+    strengths:
+      - "Business (Mendoza)"
+      - "Engineering"
+      - "Political Science"
+      - "Theology"
+      - "Alumni network (legendary)"
+    honors_program: true
+    research_opportunities: "Strong undergrad research; Glynn Family Honors Program"
+
+    # Financial
+    tuition_oop: 83000
+    estimated_net_price: 33000
+    merit_scholarship_available: true
+    need_blind: true
+    meets_full_need: true
+    financial_notes: "Meets full need. Some merit awards. Strong alumni giving = good aid budget."
+
+    # Campus Life
+    housing_guarantee_years: 4
+    greek_life_pct: 0.0
+    d1_sports: true
+    club_sports_notable:
+      - "Club Hockey"
+      - "Bengal Bouts (boxing)"
+    food_rating: 8
+    campus_safety_notes: "Extremely safe campus. Dorm life is central to the experience (no Greek life)."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  - name: "University of Chicago"
+    location:
+      city: "Chicago"
+      state: "IL"
+    type: "university"
+    setting: "urban"
+    size_undergrad: 7500
+    campus_vibe:
+      - "intellectual"
+      - "quirky"
+
+    # Academics
+    us_news_ranking: 12
+    acceptance_rate: 0.05
+    middle_50_sat: "1510-1570"
+    middle_50_act: "34-36"
+    student_faculty_ratio: "5:1"
+    popular_majors:
+      - "Economics"
+      - "Mathematics"
+      - "Computer Science"
+      - "Biology"
+    strengths:
+      - "Economics (legendary)"
+      - "Mathematics"
+      - "Physics"
+      - "Core Curriculum (rigorous)"
+      - "Political Science"
+    honors_program: false
+    research_opportunities: "Research-first culture. Undergrads expected to engage deeply. Quarter system = fast pace."
+
+    # Financial
+    tuition_oop: 88000
+    estimated_net_price: 23000
+    merit_scholarship_available: true
+    need_blind: true
+    meets_full_need: true
+    financial_notes: "Meets full need. Odyssey Scholarships eliminate loans for qualifying families."
+
+    # Campus Life
+    housing_guarantee_years: 2
+    greek_life_pct: 0.08
+    d1_sports: true
+    club_sports_notable:
+      - "Scavenger Hunt (legendary)"
+      - "Club Ultimate"
+    food_rating: 7
+    campus_safety_notes: "Hyde Park has improved significantly but still some surrounding area concerns."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  - name: "Northwestern University"
+    location:
+      city: "Evanston"
+      state: "IL"
+    type: "university"
+    setting: "suburban"
+    size_undergrad: 8900
+    campus_vibe:
+      - "ambitious"
+      - "balanced"
+
+    # Academics
+    us_news_ranking: 9
+    acceptance_rate: 0.07
+    middle_50_sat: "1490-1570"
+    middle_50_act: "34-36"
+    student_faculty_ratio: "6:1"
+    popular_majors:
+      - "Economics"
+      - "Journalism"
+      - "Engineering"
+      - "Communications"
+    strengths:
+      - "Journalism (Medill)"
+      - "Engineering (McCormick)"
+      - "Theater / Performing Arts"
+      - "Economics"
+      - "Pre-Med"
+    honors_program: true
+    research_opportunities: "Strong undergrad research. Quarter system allows broad exploration."
+
+    # Financial
+    tuition_oop: 87000
+    estimated_net_price: 24000
+    merit_scholarship_available: true
+    need_blind: true
+    meets_full_need: true
+    financial_notes: "Meets full need. Some merit/athletic scholarships available."
+
+    # Campus Life
+    housing_guarantee_years: 2
+    greek_life_pct: 0.35
+    d1_sports: true
+    club_sports_notable:
+      - "Dance Marathon (huge)"
+      - "Club Sailing"
+    food_rating: 7
+    campus_safety_notes: "Evanston is safe and walkable. Lake Michigan campus is stunning."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  - name: "University of Michigan"
+    location:
+      city: "Ann Arbor"
+      state: "MI"
+    type: "university"
+    setting: "college-town"
+    size_undergrad: 33000
+    campus_vibe:
+      - "spirited"
+      - "big-school-energy"
+
+    # Academics
+    us_news_ranking: 21
+    acceptance_rate: 0.18
+    middle_50_sat: "1380-1540"
+    middle_50_act: "32-35"
+    student_faculty_ratio: "12:1"
+    popular_majors:
+      - "Computer Science"
+      - "Business"
+      - "Engineering"
+      - "Economics"
+    strengths:
+      - "Engineering"
+      - "Business (Ross)"
+      - "Computer Science"
+      - "Pre-Med"
+      - "School spirit / Big Ten athletics"
+    honors_program: true
+    research_opportunities: "Massive research university. UROP program for freshmen."
+
+    # Financial
+    tuition_oop: 72000
+    estimated_net_price: 40000
+    merit_scholarship_available: true
+    need_blind: false
+    meets_full_need: false
+    financial_notes: "OOS sticker ~$72k. Merit scholarships available. Ann Arbor cost of living moderate."
+
+    # Campus Life
+    housing_guarantee_years: 1
+    greek_life_pct: 0.18
+    d1_sports: true
+    club_sports_notable:
+      - "Club Hockey"
+      - "Club Lacrosse"
+    food_rating: 8
+    campus_safety_notes: "Ann Arbor is one of the best college towns in America. Very safe."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "target"
+
+  - name: "University of Wisconsin-Madison"
+    location:
+      city: "Madison"
+      state: "WI"
+    type: "university"
+    setting: "college-town"
+    size_undergrad: 37000
+    campus_vibe:
+      - "fun"
+      - "midwestern-friendly"
+
+    # Academics
+    us_news_ranking: 35
+    acceptance_rate: 0.49
+    middle_50_sat: "1340-1490"
+    middle_50_act: "28-33"
+    student_faculty_ratio: "17:1"
+    popular_majors:
+      - "Biology"
+      - "Computer Science"
+      - "Economics"
+      - "Engineering"
+    strengths:
+      - "Engineering"
+      - "Business"
+      - "Computer Science"
+      - "Political Science"
+      - "Research output"
+    honors_program: true
+    research_opportunities: "Top-10 research university. Undergrads can access world-class labs."
+
+    # Financial
+    tuition_oop: 58000
+    estimated_net_price: 35000
+    merit_scholarship_available: true
+    need_blind: false
+    meets_full_need: false
+    financial_notes: "OOS ~$58k. Chancellor's and Powers-Knapp scholarships. Good value for the quality."
+
+    # Campus Life
+    housing_guarantee_years: 1
+    greek_life_pct: 0.10
+    d1_sports: true
+    club_sports_notable:
+      - "Club Hockey"
+      - "Rowing"
+    food_rating: 7
+    campus_safety_notes: "Madison is consistently ranked one of the best/safest college towns."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "safety"
