@@ -1635,3 +1635,131 @@ schools:
     standout_moments: []
     would_apply: null
     tier: "safety"
+
+  # ---------------------------------------------------------------------------
+  # INTERNATIONAL
+  # ---------------------------------------------------------------------------
+
+  - name: "University of Waterloo"
+    location:
+      city: "Waterloo"
+      state: "ON, Canada"
+    type: "university"
+    setting: "college-town"
+    size_undergrad: 36000
+    campus_vibe:
+      - "co-op-driven"
+      - "techy"
+
+    # Academics
+    us_news_ranking: null  # Top 3 in Canada for engineering
+    acceptance_rate: 0.50  # ~45-50% for engineering specifically
+    middle_50_sat: "1400-1520"  # approximate, accepts SAT/ACT
+    middle_50_act: "31-34"
+    student_faculty_ratio: "25:1"
+    popular_majors:
+      - "Computer Science"
+      - "Engineering"
+      - "Mathematics"
+      - "Accounting / Finance"
+    strengths:
+      - "World's largest co-op program (mandatory, 6,900+ employers)"
+      - "Computer Science"
+      - "Engineering (all disciplines)"
+      - "Mathematics / Actuarial Science"
+      - "Tech pipeline (Google, Tesla, Apple recruit heavily)"
+    honors_program: false
+    research_opportunities: "Co-op IS the research/experience model. 2 years of paid work integrated into degree."
+
+    # Financial
+    tuition_oop: 42000  # ~CAD 55k, converted to USD
+    estimated_net_price: 38000
+    merit_scholarship_available: true
+    need_blind: false
+    meets_full_need: false
+    financial_notes: "International tuition ~CAD 55-70k (~$40-50k USD). Co-op earnings offset significantly — students earn $33k-90k CAD total over co-op terms."
+
+    # Campus Life
+    housing_guarantee_years: 1
+    greek_life_pct: 0.02
+    d1_sports: false
+    club_sports_notable:
+      - "Warrior athletics (U Sports / Canadian university league)"
+    food_rating: 6
+    campus_safety_notes: "Waterloo is a quiet, safe university city about 1hr west of Toronto."
+
+    # Logistics
+    nearest_airport: "YYZ"  # Toronto Pearson, ~1hr drive
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "target"
+
+  - name: "Imperial College London"
+    location:
+      city: "London"
+      state: "England, UK"
+    type: "technical"
+    setting: "urban"
+    size_undergrad: 11000
+    campus_vibe:
+      - "intense"
+      - "cosmopolitan"
+
+    # Academics
+    us_news_ranking: null  # #2 QS World, #8 THE — world top-10
+    acceptance_rate: 0.12
+    middle_50_sat: "1480-1570"  # approximate for international admits
+    middle_50_act: "34-36"
+    student_faculty_ratio: "12:1"
+    popular_majors:
+      - "Engineering"
+      - "Computer Science"
+      - "Physics"
+      - "Medicine"
+    strengths:
+      - "Engineering (all disciplines, world top-5)"
+      - "Computer Science"
+      - "Physics"
+      - "STEM-only institution (like MIT/Caltech)"
+      - "3-year bachelor's degree (saves a full year)"
+    honors_program: false
+    research_opportunities: "World-class research. London location = industry access. Final-year research project required."
+
+    # Financial
+    tuition_oop: 55000  # ~£42k converted to USD
+    estimated_net_price: 55000
+    merit_scholarship_available: true
+    need_blind: false
+    meets_full_need: false
+    financial_notes: "~£38-42k/yr (~$48-55k USD). BUT 3-year degree = pay for 3 years, not 4. President's Scholarships available. Total cost competitive with US privates."
+
+    # Campus Life
+    housing_guarantee_years: 1
+    greek_life_pct: 0.0
+    d1_sports: false
+    club_sports_notable:
+      - "Rowing"
+      - "Rugby"
+      - "300+ student clubs/societies"
+    food_rating: 7
+    campus_safety_notes: "South Kensington campus — one of the safest, most affluent areas of London."
+
+    # Logistics
+    nearest_airport: "LHR"  # London Heathrow
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"

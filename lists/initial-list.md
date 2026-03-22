@@ -1,6 +1,6 @@
 # Initial School List
 
-The full universe of schools under consideration, organized by region. 26 schools currently being tracked.
+The full universe of schools under consideration, organized by region. 28 schools currently being tracked.
 
 > As schools are researched, move them to `visit-list.md` (confirmed visits) or cross them off here.
 
@@ -52,6 +52,10 @@ The full universe of schools under consideration, organized by region. 26 school
 ## Pittsburgh (1)
 - [x] Carnegie Mellon University — Pittsburgh, PA ⏳
 
+## International (2)
+- [x] University of Waterloo — Waterloo, ON, Canada ⏳ *World's largest co-op program*
+- [x] Imperial College London — London, UK ⏳ *3-year STEM degree, world top-10*
+
 ---
 
 ## Still Exploring (add candidates here)
@@ -78,8 +82,8 @@ The full universe of schools under consideration, organized by region. 26 school
 
 | Tier | Count |
 |------|-------|
-| Reach | 18 |
-| Target | 3 (BC, Georgia Tech, Michigan) |
+| Reach | 19 |
+| Target | 4 (BC, Georgia Tech, Michigan, Waterloo) |
 | Safety | 4 (Wisconsin, Purdue, Missouri S&T, OU) |
 | Untiered | 1 (NYU) |
 
