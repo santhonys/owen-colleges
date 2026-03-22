@@ -1,0 +1,83 @@
+# ============================================================================
+# Owen's College Tracker — Structured School Data
+# ============================================================================
+#
+# This is the single source of truth for comparable school data.
+# See data/schema.md for full field definitions.
+#
+# Fields are grouped into:
+#   - Identity: name, location, type, setting, size, vibe
+#   - Academics: rankings, test scores, programs, research
+#   - Financial: costs, aid, scholarships
+#   - Campus Life: housing, social, sports, food, safety
+#   - Logistics: distance, travel, visit status
+#   - Our Assessment: ratings filled in after visiting
+#
+# All fields are optional except 'name'.
+# Rating scales are 1-10 unless noted otherwise.
+# ============================================================================
+
+schools: []
+
+# Example entry (uncomment and modify):
+#
+# schools:
+#   - name: "University of Example"
+#     location:
+#       city: "Exampleville"
+#       state: "FL"
+#     type: "university"           # university | lac | technical
+#     setting: "suburban"          # urban | suburban | rural | college-town
+#     size_undergrad: 35000
+#     campus_vibe:
+#       - "spirited"
+#       - "diverse"
+#
+#     # Academics
+#     us_news_ranking: 30
+#     acceptance_rate: 0.35
+#     middle_50_sat: "1250-1420"
+#     middle_50_act: "28-32"
+#     student_faculty_ratio: "17:1"
+#     popular_majors:
+#       - "Engineering"
+#       - "Business"
+#     strengths:
+#       - "Engineering"
+#       - "Marine Biology"
+#     honors_program: true
+#     research_opportunities: "Strong undergrad research program, summer REUs available"
+#
+#     # Financial
+#     tuition_oop: 45000
+#     estimated_net_price: 28000
+#     merit_scholarship_available: true
+#     need_blind: true
+#     meets_full_need: false
+#     financial_notes: "Auto-merit for SAT above 1400"
+#
+#     # Campus Life
+#     housing_guarantee_years: 2
+#     greek_life_pct: 0.15
+#     d1_sports: true
+#     club_sports_notable:
+#       - "Rugby"
+#       - "Sailing"
+#     food_rating: 7
+#     campus_safety_notes: "Well-lit campus, escort service available"
+#
+#     # Logistics
+#     distance_from_home_miles: 250
+#     drive_time: "4h"
+#     nearest_airport: "EXM"
+#     visit_date: "2026-04-15"
+#     visit_status: "scheduled"    # not-scheduled | scheduled | visited | declined
+#
+#     # Our Assessment (after visit)
+#     owen_rating: null
+#     parent_rating: null
+#     fit_notes: ""
+#     concerns: []
+#     standout_moments: []
+#     would_apply: null             # yes | no | maybe
+#     tier: null                    # reach | target | safety
