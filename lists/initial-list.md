@@ -1,6 +1,6 @@
 # Initial School List
 
-The full universe of schools under consideration, organized by region. 24 schools currently being tracked.
+The full universe of schools under consideration, organized by region. 26 schools currently being tracked.
 
 > As schools are researched, move them to `visit-list.md` (confirmed visits) or cross them off here.
 
@@ -34,6 +34,12 @@ The full universe of schools under consideration, organized by region. 24 school
 - [x] Caltech — Pasadena, CA ⏳
 - [x] Harvey Mudd College — Claremont, CA ⏳
 - [x] Pomona College — Claremont, CA ⏳
+
+## Oklahoma / Home State (1)
+- [x] University of Oklahoma — Norman, OK ⏳ 🏠 *In-state + Honors College*
+
+## Missouri (1)
+- [x] Missouri S&T — Rolla, MO ⏳ *Connection Award for OK residents*
 
 ## Midwest (6)
 - [x] University of Chicago — Chicago, IL ⏳
@@ -74,7 +80,7 @@ The full universe of schools under consideration, organized by region. 24 school
 |------|-------|
 | Reach | 18 |
 | Target | 3 (BC, Georgia Tech, Michigan) |
-| Safety | 2 (Wisconsin, Purdue) |
+| Safety | 4 (Wisconsin, Purdue, Missouri S&T, OU) |
 | Untiered | 1 (NYU) |
 
 **Note:** This is a reach-heavy list. Consider adding more target and safety schools as Owen's interests sharpen.

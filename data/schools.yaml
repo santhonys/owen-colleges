@@ -1506,3 +1506,132 @@ schools:
     standout_moments: []
     would_apply: null
     tier: "safety"
+
+  # ---------------------------------------------------------------------------
+  # VALUE / SAFETY — REGIONAL
+  # ---------------------------------------------------------------------------
+
+  - name: "Missouri S&T"
+    location:
+      city: "Rolla"
+      state: "MO"
+    type: "technical"
+    setting: "college-town"
+    size_undergrad: 7000
+    campus_vibe:
+      - "engineering-culture"
+      - "small-town"
+
+    # Academics
+    us_news_ranking: 42  # public engineering
+    acceptance_rate: 0.81
+    middle_50_sat: "1210-1430"
+    middle_50_act: "26-32"
+    student_faculty_ratio: "18:1"
+    popular_majors:
+      - "Mechanical Engineering"
+      - "Computer Science"
+      - "Civil Engineering"
+      - "Chemical Engineering"
+    strengths:
+      - "Engineering (top 42 public, all disciplines)"
+      - "Computer Science"
+      - "Mining & Metallurgical Engineering"
+      - "Explosives Engineering (one of few in US)"
+      - "Strong industry placement"
+    honors_program: true
+    research_opportunities: "Undergrad research available. Solar car team, concrete canoe, and other hands-on engineering teams."
+
+    # Financial
+    tuition_oop: 35000
+    estimated_net_price: 22000
+    merit_scholarship_available: true
+    need_blind: false
+    meets_full_need: false
+    financial_notes: "Connection Award for OK/AR/KS residents reduces tuition. Strong merit scholarships. Excellent ROI."
+
+    # Campus Life
+    housing_guarantee_years: 1
+    greek_life_pct: 0.20
+    d1_sports: false
+    club_sports_notable:
+      - "Solar Car Team"
+      - "Miner football (D2)"
+    food_rating: 5
+    campus_safety_notes: "Rolla is a very small, safe town. Not much to do off campus — very focused environment."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "safety"
+
+  - name: "University of Oklahoma"
+    location:
+      city: "Norman"
+      state: "OK"
+    type: "university"
+    setting: "college-town"
+    size_undergrad: 23000
+    campus_vibe:
+      - "spirited"
+      - "friendly"
+
+    # Academics
+    us_news_ranking: 101  # engineering
+    acceptance_rate: 0.73
+    middle_50_sat: "1120-1340"
+    middle_50_act: "24-30"
+    student_faculty_ratio: "17:1"
+    popular_majors:
+      - "Engineering"
+      - "Business"
+      - "Biology"
+      - "Communications"
+    strengths:
+      - "Petroleum Engineering (top 10 nationally)"
+      - "Meteorology (#1)"
+      - "Aviation"
+      - "Business (Price College)"
+      - "Honors College (selective, small-school feel)"
+    honors_program: true
+    research_opportunities: "R1 research university. Honors College students get priority research access and small seminar classes."
+
+    # Financial
+    tuition_oop: 10000
+    estimated_net_price: 10000
+    merit_scholarship_available: true
+    need_blind: false
+    meets_full_need: false
+    financial_notes: "IN-STATE — ~$10k/yr. National Merit finalist = full ride. Generous merit scholarships. Best financial floor on the list."
+
+    # Campus Life
+    housing_guarantee_years: 1
+    greek_life_pct: 0.25
+    d1_sports: true
+    club_sports_notable:
+      - "Football (Big 12 → SEC culture)"
+      - "Club Rowing"
+    food_rating: 7
+    campus_safety_notes: "Norman is safe and family-friendly. Campus is well-maintained."
+
+    # Logistics
+    distance_from_home_miles: 0
+    drive_time: "local"
+    nearest_airport: "OKC"
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "safety"
