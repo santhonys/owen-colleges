@@ -1257,3 +1257,252 @@ schools:
     standout_moments: []
     would_apply: null
     tier: "safety"
+
+  # ---------------------------------------------------------------------------
+  # NEW ADDITIONS — ENGINEERING FOCUS
+  # ---------------------------------------------------------------------------
+
+  - name: "Cornell University"
+    location:
+      city: "Ithaca"
+      state: "NY"
+    type: "university"
+    setting: "college-town"
+    size_undergrad: 15500
+    campus_vibe:
+      - "driven"
+      - "outdoorsy"
+
+    # Academics
+    us_news_ranking: 12
+    acceptance_rate: 0.08
+    middle_50_sat: "1470-1560"
+    middle_50_act: "34-35"
+    student_faculty_ratio: "9:1"
+    popular_majors:
+      - "Engineering"
+      - "Computer Science"
+      - "Biology"
+      - "Business"
+    strengths:
+      - "Engineering (best in Ivy League)"
+      - "Computer Science"
+      - "Architecture"
+      - "Hotel Administration"
+      - "Agriculture / Life Sciences"
+    honors_program: false
+    research_opportunities: "Massive research university within an Ivy. Undergrad research widely available across all colleges."
+
+    # Financial
+    tuition_oop: 85000
+    estimated_net_price: 25000
+    merit_scholarship_available: false
+    need_blind: true
+    meets_full_need: true
+    financial_notes: "Need-based only for endowed colleges. Some statutory colleges (Engineering, Agriculture) have lower tuition for NY residents."
+
+    # Campus Life
+    housing_guarantee_years: 2
+    greek_life_pct: 0.25
+    d1_sports: true
+    club_sports_notable:
+      - "Hockey (big culture)"
+      - "Crew"
+      - "Outdoor Education"
+    food_rating: 8
+    campus_safety_notes: "Ithaca is isolated but very safe. Gorgeous gorges and waterfalls on campus."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  - name: "Rice University"
+    location:
+      city: "Houston"
+      state: "TX"
+    type: "university"
+    setting: "urban"
+    size_undergrad: 4500
+    campus_vibe:
+      - "collaborative"
+      - "quirky"
+
+    # Academics
+    us_news_ranking: 17
+    acceptance_rate: 0.08
+    middle_50_sat: "1500-1570"
+    middle_50_act: "34-36"
+    student_faculty_ratio: "6:1"
+    popular_majors:
+      - "Engineering"
+      - "Computer Science"
+      - "Economics"
+      - "Biochemistry"
+    strengths:
+      - "Engineering (Brown School)"
+      - "Computer Science"
+      - "Architecture"
+      - "Pre-Med"
+      - "Residential college system"
+    honors_program: false
+    research_opportunities: "Small school with major research access. Texas Medical Center next door. Undergrads work directly with faculty."
+
+    # Financial
+    tuition_oop: 74000
+    estimated_net_price: 20000
+    merit_scholarship_available: true
+    need_blind: true
+    meets_full_need: true
+    financial_notes: "Meets full need. Generous merit awards. Families under $75k pay nothing. One of the best values in top-20."
+
+    # Campus Life
+    housing_guarantee_years: 4
+    greek_life_pct: 0.0
+    d1_sports: true
+    club_sports_notable:
+      - "Beer Bike (legendary tradition)"
+      - "Club Ultimate"
+    food_rating: 8
+    campus_safety_notes: "300-acre campus inside a hedge. Very safe. Houston's Museum District is adjacent."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  - name: "Harvey Mudd College"
+    location:
+      city: "Claremont"
+      state: "CA"
+    type: "technical"
+    setting: "suburban"
+    size_undergrad: 900
+    campus_vibe:
+      - "nerdy"
+      - "tight-knit"
+
+    # Academics
+    us_news_ranking: 1  # LAC for STEM
+    acceptance_rate: 0.13
+    middle_50_sat: "1490-1570"
+    middle_50_act: "34-36"
+    student_faculty_ratio: "8:1"
+    popular_majors:
+      - "Engineering"
+      - "Computer Science"
+      - "Physics"
+      - "Mathematics"
+    strengths:
+      - "Engineering (all students take core)"
+      - "Computer Science"
+      - "Physics"
+      - "STEM + humanities balance (liberal arts core)"
+      - "Claremont Consortium access"
+    honors_program: false
+    research_opportunities: "Clinic Program pairs teams with real companies on year-long projects. Nearly all students do research."
+
+    # Financial
+    tuition_oop: 82000
+    estimated_net_price: 35000
+    merit_scholarship_available: true
+    need_blind: true
+    meets_full_need: true
+    financial_notes: "Meets full need. Some merit scholarships. Highest mid-career earnings of any LAC."
+
+    # Campus Life
+    housing_guarantee_years: 4
+    greek_life_pct: 0.0
+    d1_sports: false
+    club_sports_notable:
+      - "Cross-registration sports with Claremont-Mudd-Scripps"
+      - "Unicycle Hockey (yes, really)"
+    food_rating: 7
+    campus_safety_notes: "Claremont is quiet and safe. Shares campus resources with Pomona and the other Claremont colleges."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "reach"
+
+  - name: "Purdue University"
+    location:
+      city: "West Lafayette"
+      state: "IN"
+    type: "university"
+    setting: "college-town"
+    size_undergrad: 38000
+    campus_vibe:
+      - "hardworking"
+      - "midwestern"
+
+    # Academics
+    us_news_ranking: 43
+    acceptance_rate: 0.53
+    middle_50_sat: "1210-1440"
+    middle_50_act: "27-33"
+    student_faculty_ratio: "13:1"
+    popular_majors:
+      - "Engineering"
+      - "Computer Science"
+      - "Business"
+      - "Biology"
+    strengths:
+      - "Engineering (top 5 nationally)"
+      - "Computer Science"
+      - "Aviation / Aerospace"
+      - "Agriculture"
+      - "Pharmacy"
+    honors_program: true
+    research_opportunities: "Major research university. Strong co-op and internship pipeline. Engineering career fairs are massive."
+
+    # Financial
+    tuition_oop: 44000
+    estimated_net_price: 28000
+    merit_scholarship_available: true
+    need_blind: false
+    meets_full_need: false
+    financial_notes: "Tuition has been frozen for 12+ years. Excellent value OOS. Strong merit scholarships available."
+
+    # Campus Life
+    housing_guarantee_years: 1
+    greek_life_pct: 0.18
+    d1_sports: true
+    club_sports_notable:
+      - "Grand Prix (go-kart race tradition)"
+      - "Club Hockey"
+    food_rating: 7
+    campus_safety_notes: "West Lafayette is very safe. Classic Big Ten college town."
+
+    # Logistics
+    visit_status: "not-scheduled"
+
+    # Our Assessment
+    owen_rating: null
+    parent_rating: null
+    fit_notes: ""
+    concerns: []
+    standout_moments: []
+    would_apply: null
+    tier: "safety"

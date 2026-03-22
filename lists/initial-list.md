@@ -1,15 +1,16 @@
 # Initial School List
 
-The full universe of schools under consideration, organized by region. 20 schools currently being tracked.
+The full universe of schools under consideration, organized by region. 24 schools currently being tracked.
 
 > As schools are researched, move them to `visit-list.md` (confirmed visits) or cross them off here.
 
 ---
 
-## Ivy League / Elite Northeast (4)
+## Ivy League / Elite Northeast (5)
 - [x] Yale University — New Haven, CT ⏳
 - [x] Brown University — Providence, RI ⏳
 - [x] Columbia University — New York, NY ⏳
+- [x] Cornell University — Ithaca, NY ⏳
 - [x] MIT — Cambridge, MA ⏳
 
 ## Boston Area (1)
@@ -23,17 +24,22 @@ The full universe of schools under consideration, organized by region. 20 school
 - [x] Emory University — Atlanta, GA ⏳
 - [x] Georgia Tech — Atlanta, GA ⏳
 
-## California (5)
+## Texas (1)
+- [x] Rice University — Houston, TX ⏳
+
+## California (6)
 - [x] Stanford University — Stanford, CA ⏳
 - [x] UC Berkeley — Berkeley, CA ⏳
 - [x] UCLA — Los Angeles, CA ⏳
 - [x] Caltech — Pasadena, CA ⏳
+- [x] Harvey Mudd College — Claremont, CA ⏳
 - [x] Pomona College — Claremont, CA ⏳
 
-## Midwest (4)
+## Midwest (6)
 - [x] University of Chicago — Chicago, IL ⏳
 - [x] Northwestern University — Evanston, IL ⏳
 - [x] University of Notre Dame — Notre Dame, IN ⏳
+- [x] Purdue University — West Lafayette, IN ⏳
 - [x] University of Michigan — Ann Arbor, MI ⏳
 - [x] University of Wisconsin-Madison — Madison, WI ⏳
 
@@ -66,9 +72,9 @@ The full universe of schools under consideration, organized by region. 20 school
 
 | Tier | Count |
 |------|-------|
-| Reach | 15 |
+| Reach | 18 |
 | Target | 3 (BC, Georgia Tech, Michigan) |
-| Safety | 1 (Wisconsin) |
+| Safety | 2 (Wisconsin, Purdue) |
 | Untiered | 1 (NYU) |
 
 **Note:** This is a reach-heavy list. Consider adding more target and safety schools as Owen's interests sharpen.
@@ -78,6 +84,6 @@ The full universe of schools under consideration, organized by region. 20 school
 When adding schools, make sure the overall list includes:
 - A healthy mix of **reach / target / safety** tiers (currently skewed reach)
 - Geographic diversity (currently no Florida, limited South)
-- A range of sizes — from Caltech (1,000) to Wisconsin (37,000)
+- A range of sizes — from Harvey Mudd (900) to Purdue (38,000)
 - At least a few schools where merit aid is likely
 - Schools that are strong in Owen's areas of interest
